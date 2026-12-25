@@ -1,0 +1,20 @@
+{
+  "name": "employee-payroll-system",
+  "version": "1.0.0",
+  "description": "Employee Payroll Management System for Netlify",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "db:generate": "drizzle-kit generate"
+  },
+  "dependencies": {
+    "@netlify/database": "^1.1.0",
+    "@netlify/functions": "^3.0.0",
+    "drizzle-orm": "beta"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "drizzle-kit": "beta",
+    "typescript": "^5.7.0"
+  }
+}
